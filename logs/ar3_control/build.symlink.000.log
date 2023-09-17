@@ -1,0 +1,4 @@
+Symlinking /home/snw13/ar3_ws/devel/lib/ar3_control/move_group_demo
+Symlinking /home/snw13/ar3_ws/devel/lib/pkgconfig/ar3_control.pc
+Symlinking /home/snw13/ar3_ws/devel/share/ar3_control/cmake/ar3_controlConfig.cmake
+Symlinking /home/snw13/ar3_ws/devel/share/ar3_control/cmake/ar3_controlConfig-version.cmake

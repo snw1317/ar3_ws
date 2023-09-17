@@ -1,0 +1,8 @@
+prefix=/home/snw13/ar3_ws/devel/.private/ar3_description
+
+Name: ar3_description
+Description: Description of ar3_description
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

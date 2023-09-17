@@ -1,0 +1,1 @@
+/home/snw13/ar3_ws/devel/.private/workcell_description/share/workcell_description/cmake/workcell_descriptionConfig-version.cmake

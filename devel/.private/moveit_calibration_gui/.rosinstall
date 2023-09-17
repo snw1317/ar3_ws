@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/snw13/ar3_ws/devel/.private/moveit_calibration_gui/setup.sh

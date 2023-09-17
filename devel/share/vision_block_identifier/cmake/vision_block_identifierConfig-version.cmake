@@ -1,0 +1,1 @@
+/home/snw13/ar3_ws/devel/.private/vision_block_identifier/share/vision_block_identifier/cmake/vision_block_identifierConfig-version.cmake

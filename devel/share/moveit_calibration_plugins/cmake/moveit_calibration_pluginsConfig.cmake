@@ -1,0 +1,1 @@
+/home/snw13/ar3_ws/devel/.private/moveit_calibration_plugins/share/moveit_calibration_plugins/cmake/moveit_calibration_pluginsConfig.cmake

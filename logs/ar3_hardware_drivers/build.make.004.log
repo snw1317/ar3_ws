@@ -1,0 +1,73 @@
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[35m[1mScanning dependencies of target ar3_hardware_drivers[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ar3_hardware_drivers.dir/src/TeensyDriver.cpp.o[0m
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:40[m[K,
+                 from [01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/include/ar3_hardware_drivers/TeensyDriver.h:9[m[K,
+                 from [01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:1[m[K:
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:[m[K In member function ‘[01m[Kvoid ar3_hardware_drivers::TeensyDriver::exchange(std::string)[m[K’:
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:159:18:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 8 has type ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K-Wformat=[m[K]
+  159 |         ROS_WARN([01;35m[K"Unknown header %s"[m[K, header);
+      |                  [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:351:165:[m[K [01;36m[Knote: [m[Kin definition of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER[m[K’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, [01;36m[K__VA_ARGS__[m[K)
+      |                                                                                                                                                                     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:390:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION[m[K’
+  390 |       [01;36m[KROSCONSOLE_PRINT_AT_LOCATION[m[K(__VA_ARGS__); \
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:575:35:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_COND[m[K’
+  575 | #define ROS_LOG(level, name, ...) [01;36m[KROS_LOG_COND[m[K(true, level, name, __VA_ARGS__)
+      |                                   [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/rosconsole/macros_generated.h:162:23:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG[m[K’
+  162 | #define ROS_WARN(...) [01;36m[KROS_LOG[m[K(::ros::console::levels::Warn, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                       [01;36m[K^~~~~~~[m[K
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:159:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_WARN[m[K’
+  159 |         [01;36m[KROS_WARN[m[K("Unknown header %s", header);
+      |         [01;36m[K^~~~~~~~[m[K
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:159:35:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  159 |         ROS_WARN("Unknown header [01;36m[K%s[m[K", header);
+      |                                  [01;36m[K~^[m[K
+      |                                   [01;36m[K|[m[K
+      |                                   [01;36m[Kchar*[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:40[m[K,
+                 from [01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/include/ar3_hardware_drivers/TeensyDriver.h:9[m[K,
+                 from [01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:1[m[K:
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:[m[K In member function ‘[01m[Kvoid ar3_hardware_drivers::TeensyDriver::checkInit(std::string)[m[K’:
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:215:19:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 8 has type ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K-Wformat=[m[K]
+  215 |         ROS_ERROR([01;35m[K"Firmware version mismatch %s"[m[K, version);
+      |                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:351:165:[m[K [01;36m[Knote: [m[Kin definition of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER[m[K’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, [01;36m[K__VA_ARGS__[m[K)
+      |                                                                                                                                                                     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:390:7:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROSCONSOLE_PRINT_AT_LOCATION[m[K’
+  390 |       [01;36m[KROSCONSOLE_PRINT_AT_LOCATION[m[K(__VA_ARGS__); \
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/console.h:575:35:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG_COND[m[K’
+  575 | #define ROS_LOG(level, name, ...) [01;36m[KROS_LOG_COND[m[K(true, level, name, __VA_ARGS__)
+      |                                   [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/rosconsole/macros_generated.h:214:24:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_LOG[m[K’
+  214 | #define ROS_ERROR(...) [01;36m[KROS_LOG[m[K(::ros::console::levels::Error, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                        [01;36m[K^~~~~~~[m[K
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:215:9:[m[K [01;36m[Knote: [m[Kin expansion of macro ‘[01m[KROS_ERROR[m[K’
+  215 |         [01;36m[KROS_ERROR[m[K("Firmware version mismatch %s", version);
+      |         [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/snw13/ar3_ws/src/ar3_core/ar3_hardware_drivers/src/TeensyDriver.cpp:215:47:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  215 |         ROS_ERROR("Firmware version mismatch [01;36m[K%s[m[K", version);
+      |                                              [01;36m[K~^[m[K
+      |                                               [01;36m[K|[m[K
+      |                                               [01;36m[Kchar*[m[K
+[100%] [32m[1mLinking CXX shared library /home/snw13/ar3_ws/devel/.private/ar3_hardware_drivers/lib/libar3_hardware_drivers.so[0m
+[100%] Built target ar3_hardware_drivers

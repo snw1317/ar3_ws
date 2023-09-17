@@ -1,0 +1,8 @@
+prefix=/home/snw13/ar3_ws/install
+
+Name: workcell_description
+Description: Description of workcell_description
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

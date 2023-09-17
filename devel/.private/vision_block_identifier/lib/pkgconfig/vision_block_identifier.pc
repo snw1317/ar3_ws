@@ -1,0 +1,8 @@
+prefix=/home/snw13/ar3_ws/devel/.private/vision_block_identifier
+
+Name: vision_block_identifier
+Description: Description of vision_block_identifier
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
