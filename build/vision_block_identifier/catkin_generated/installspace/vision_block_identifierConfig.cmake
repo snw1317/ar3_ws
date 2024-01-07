@@ -68,7 +68,7 @@ set(vision_block_identifier_CONFIG_INCLUDED TRUE)
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
   set(vision_block_identifier_SOURCE_PREFIX /home/snw13/ar3_ws/src/vision_block_identifier)
-  set(vision_block_identifier_DEVEL_PREFIX /home/snw13/ar3_ws/devel/.private/vision_block_identifier)
+  set(vision_block_identifier_DEVEL_PREFIX /home/snw13/ar3_ws/devel)
   set(vision_block_identifier_INSTALL_PREFIX "")
   set(vision_block_identifier_PREFIX ${vision_block_identifier_DEVEL_PREFIX})
 else()

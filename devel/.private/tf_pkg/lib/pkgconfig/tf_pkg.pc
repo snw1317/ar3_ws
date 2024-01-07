@@ -1,8 +1,0 @@
-prefix=/home/snw13/ar3_ws/devel/.private/tf_pkg
-
-Name: tf_pkg
-Description: Description of tf_pkg
-Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 

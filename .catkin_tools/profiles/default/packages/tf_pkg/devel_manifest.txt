@@ -1,5 +1,0 @@
-tf_pkg
-/home/snw13/ar3_ws/devel/.private/tf_pkg/cmake.lock /home/snw13/ar3_ws/devel/./cmake.lock
-/home/snw13/ar3_ws/devel/.private/tf_pkg/lib/pkgconfig/tf_pkg.pc /home/snw13/ar3_ws/devel/lib/pkgconfig/tf_pkg.pc
-/home/snw13/ar3_ws/devel/.private/tf_pkg/share/tf_pkg/cmake/tf_pkgConfig-version.cmake /home/snw13/ar3_ws/devel/share/tf_pkg/cmake/tf_pkgConfig-version.cmake
-/home/snw13/ar3_ws/devel/.private/tf_pkg/share/tf_pkg/cmake/tf_pkgConfig.cmake /home/snw13/ar3_ws/devel/share/tf_pkg/cmake/tf_pkgConfig.cmake

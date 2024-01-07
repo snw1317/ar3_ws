@@ -1,1 +1,8 @@
-/home/snw13/ar3_ws/devel/.private/vision_block_identifier/lib/pkgconfig/vision_block_identifier.pc
+prefix=/home/snw13/ar3_ws/devel
+
+Name: vision_block_identifier
+Description: Description of vision_block_identifier
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

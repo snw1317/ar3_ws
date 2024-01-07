@@ -1,6 +1,0 @@
-devel_space: /home/snw13/ar3_ws/devel
-install: false
-install_space: /home/snw13/ar3_ws/install
-profile: default
-source_space: /home/snw13/ar3_ws/src
-workspace: /home/snw13/ar3_ws

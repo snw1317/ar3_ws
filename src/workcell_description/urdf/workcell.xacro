@@ -2,14 +2,14 @@
 <robot name="workcell" xmlns:xacro="http://www.ros.org/wiki/xacro">
     
         <!-- Load your robot model -->
-    <xacro:include filename="$(find ar3_description)/urdf/ar3.urdf.xacro" />
+    <xacro:include filename="$(find ar3_description)/urdf/ar3_gazebo.urdf.xacro" />
     <xacro:include filename="$(find realsense2_description)/urdf/_d435i.urdf.xacro"/>
     
     <!-- Floor -->
     <link name="floor">
         <visual>
             <geometry>
-                <box size="0.9652 0.6096 0.01"/>
+                <box size="0.9652 0.6096 0.02"/>
             </geometry>
             <origin xyz="0 0 -0.01" rpy="0 0 1.57"/>
             <material name="wood">
@@ -18,8 +18,9 @@
         </visual>
         <collision>
             <geometry>
-                <box size="2 2 0.01"/>
+                <box size="2 2 0.02"/>
             </geometry>
+            <origin xyz="0 0 -0.01" rpy="0 0 1.57"/>
         </collision>
     </link>
 
@@ -38,8 +39,37 @@
             <geometry>
                 <box size="2 2 0.1"/>
             </geometry>
+            <origin xyz="0.35 0 0" rpy="1.57 0 1.57"/>
         </collision>
     </link>
+
+    <link name="orange_block">
+        <visual>
+            <geometry>
+                <box size="0.02 0.02 0.02"/> <!-- dimensions of the block (can change as per need) -->
+            </geometry>
+            <material name="orange">
+                <color rgba="1 0.5 0 1.0"/> <!-- RGBA values for orange -->
+            </material>
+
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.02 0.02 0.02"/> <!-- dimensions of the block for collision -->
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value=".002"/> <!-- weight of the block -->
+            <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/> 
+            <!-- Above values are a rough approximation for a 0.1m cube. Change if needed. -->
+        </inertial>
+    </link>
+
+    <joint name="world_to_floor" type="fixed">
+        <parent link="world"/>
+        <child link="floor"/>
+        <origin xyz="0 -.4826 0" rpy="0 0 0"/> 
+    </joint>
 
     <joint name="floor_to_wall" type="fixed">
         <parent link="floor"/>
@@ -47,29 +77,31 @@
         <origin xyz="0 0 1" rpy="0 0 0"/>
     </joint>
 
+<!--
     <joint name="floor_to_base_link" type="fixed">
         <parent link="floor"/>
         <child link="base_link"/>
-        <origin xyz="0 0.4826 0" rpy="0 0 0"/>  <!-- Adjust xyz values for desired robot position -->
-    </joint>
-    
-    
-    <xacro:sensor_d435i parent="base_link" name="camera">
-        <origin xyz="0 0 0" rpy="0 0 0"/>
+        <origin xyz="0 0.4826 0" rpy="0 0 0"/>   Adjust xyz values for desired robot position 
+    </joint>-->
+
+    <xacro:sensor_d435i parent="world" name="camera">
+        <origin xyz="-1 0 0" rpy="0 0 0"/>
     </xacro:sensor_d435i>
 
 
     <joint name="floor_link_to_d435" type="fixed">
-        <origin xyz="0 -0.6858 0.6096" rpy="0 1.57 1.57"/> <!-- adjust the position and orientation -->
-        <parent link="base_link"/> <!-- or whichever link you want to attach to -->
+        <origin xyz="0 -.6858 0.58" rpy="0 1.57 1.57"/> <!-- adjust the position and orientation  <origin xyz="0 -0.6858 0.5846" rpy="0 1.57 1.57"/> -->
+        <parent link="world"/> <!-- or whichever link you want to attach to -->
         <child link="camera_link"/>
     </joint>
 
+    <joint name="floor_to_orange_block" type="fixed">
+        <origin xyz="0 -.1 0.005"/> <!-- Position on the floor. Change x, y to your preference. z is half the height of the block to make it sit on the floor. -->
+        <parent link="floor"/>
+        <child link="orange_block"/>
+    </joint>
 
-    <!-- Add more objects as required -->
-    
-
-    
+    <!-- Add more objects as required -->  
 
 
     <!-- You can add your robot model here or include any other xacro files -->

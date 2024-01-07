@@ -1,1 +1,8 @@
-/home/snw13/ar3_ws/devel/.private/workcell_description/lib/pkgconfig/workcell_description.pc
+prefix=/home/snw13/ar3_ws/devel
+
+Name: workcell_description
+Description: Description of workcell_description
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

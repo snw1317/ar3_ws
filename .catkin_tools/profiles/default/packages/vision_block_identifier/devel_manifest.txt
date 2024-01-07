@@ -1,5 +1,0 @@
-vision_block_identifier
-/home/snw13/ar3_ws/devel/.private/vision_block_identifier/cmake.lock /home/snw13/ar3_ws/devel/./cmake.lock
-/home/snw13/ar3_ws/devel/.private/vision_block_identifier/lib/pkgconfig/vision_block_identifier.pc /home/snw13/ar3_ws/devel/lib/pkgconfig/vision_block_identifier.pc
-/home/snw13/ar3_ws/devel/.private/vision_block_identifier/share/vision_block_identifier/cmake/vision_block_identifierConfig.cmake /home/snw13/ar3_ws/devel/share/vision_block_identifier/cmake/vision_block_identifierConfig.cmake
-/home/snw13/ar3_ws/devel/.private/vision_block_identifier/share/vision_block_identifier/cmake/vision_block_identifierConfig-version.cmake /home/snw13/ar3_ws/devel/share/vision_block_identifier/cmake/vision_block_identifierConfig-version.cmake

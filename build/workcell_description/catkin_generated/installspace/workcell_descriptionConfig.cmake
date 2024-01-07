@@ -68,7 +68,7 @@ set(workcell_description_CONFIG_INCLUDED TRUE)
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
   set(workcell_description_SOURCE_PREFIX /home/snw13/ar3_ws/src/workcell_description)
-  set(workcell_description_DEVEL_PREFIX /home/snw13/ar3_ws/devel/.private/workcell_description)
+  set(workcell_description_DEVEL_PREFIX /home/snw13/ar3_ws/devel)
   set(workcell_description_INSTALL_PREFIX "")
   set(workcell_description_PREFIX ${workcell_description_DEVEL_PREFIX})
 else()

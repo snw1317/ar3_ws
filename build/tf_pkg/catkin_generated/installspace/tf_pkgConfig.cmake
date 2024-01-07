@@ -68,7 +68,7 @@ set(tf_pkg_CONFIG_INCLUDED TRUE)
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
   set(tf_pkg_SOURCE_PREFIX /home/snw13/ar3_ws/src/tf_pkg)
-  set(tf_pkg_DEVEL_PREFIX /home/snw13/ar3_ws/devel/.private/tf_pkg)
+  set(tf_pkg_DEVEL_PREFIX /home/snw13/ar3_ws/devel)
   set(tf_pkg_INSTALL_PREFIX "")
   set(tf_pkg_PREFIX ${tf_pkg_DEVEL_PREFIX})
 else()

@@ -1,0 +1,2 @@
+ar3_core/ar3_control:ar3_core/ar3_description:ar3_core/ar3_gazebo:ar3_core/ar3_hardware_drivers:ar3_core/ar3_hardware_interface:ar3_core/ar3_moveit_config:moveit_calibration/moveit_calibration_gui:moveit_calibration/moveit_calibration_plugins:tf_pkg:vision_block_identifier:workcell_description
+-DCATKIN_DEVEL_PREFIX=/home/snw13/ar3_ws/devel -DCMAKE_INSTALL_PREFIX=/home/snw13/ar3_ws/install -G Unix Makefiles
