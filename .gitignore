@@ -1,0 +1,5 @@
+# Ignore catkin/cmake build outputs
+build/
+devel/
+logs/
+
