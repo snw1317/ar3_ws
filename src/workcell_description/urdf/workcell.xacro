@@ -7,82 +7,81 @@
     
     <!-- Floor -->
     <link name="floor">
+        <inertial>
+            <mass value="1.0"/>
+            <inertia ixx="1" ixy="0" ixz="0" iyy="1" iyz="0" izz="1"/>
+        </inertial>
         <visual>
             <geometry>
-                <box size="0.9652 0.6096 0.02"/>
+                <box size="0.9652 0.6096 0.1"/>
             </geometry>
-            <origin xyz="0 0 -0.01" rpy="0 0 1.57"/>
+            <!-- <origin xyz="0 0 -0.02" rpy="0 0 1.57"/> -->
             <material name="wood">
                 <color rgba="0.82 0.71 0.55 1.0"/>
             </material>
         </visual>
         <collision>
             <geometry>
-                <box size="2 2 0.02"/>
+                <box size="2 2 0.1"/>
             </geometry>
-            <origin xyz="0 0 -0.01" rpy="0 0 1.57"/>
+            <!-- <origin xyz="0 0 -0.02" rpy="0 0 1.57"/> -->
         </collision>
+        <gazebo>
+            <static>true</static>
+        </gazebo>
     </link>
 
-    <!-- Wall -->
+    <!-- Wall  -->
     <link name="wall">
         <visual>
             <geometry>
                 <box size="2 2 0.1"/>
             </geometry>
-            <origin xyz="0.35 0 0" rpy="1.57 0 1.57"/>
+            <!-- <origin xyz=".4 0 0" rpy="1.57 0 0"/> -->
             <material name="blue">
                 <color rgba="0 0 1 1.0"/>
             </material>
         </visual>
         <collision>
             <geometry>
-                <box size="2 2 0.1"/>
+                <box size="2 2 0.2"/>
             </geometry>
-            <origin xyz="0.35 0 0" rpy="1.57 0 1.57"/>
-        </collision>
+            <!-- <origin xyz="0.35 0 0" rpy="1.57 0 1.57"/> -->
+        </collision>      
     </link>
-
+ 
+    <!-- Orange Block -->
     <link name="orange_block">
-        <visual>
-            <geometry>
-                <box size="0.02 0.02 0.02"/> <!-- dimensions of the block (can change as per need) -->
-            </geometry>
-            <material name="orange">
-                <color rgba="1 0.5 0 1.0"/> <!-- RGBA values for orange -->
-            </material>
-
-        </visual>
+        <inertial>
+            <mass value="0.1"/>
+            <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+        </inertial>
         <collision>
             <geometry>
-                <box size="0.02 0.02 0.02"/> <!-- dimensions of the block for collision -->
+                <box size="0.02 0.02 0.02"/>
             </geometry>
         </collision>
-        <inertial>
-            <mass value=".002"/> <!-- weight of the block -->
-            <inertia ixx="0.001" ixy="0.0" ixz="0.0" iyy="0.001" iyz="0.0" izz="0.001"/> 
-            <!-- Above values are a rough approximation for a 0.1m cube. Change if needed. -->
-        </inertial>
+        <visual>
+            <geometry>
+                <box size="0.02 0.02 0.02"/>
+            </geometry>
+        </visual>
     </link>
+
+
+ <!-- joints ============================================================= -->
 
     <joint name="world_to_floor" type="fixed">
         <parent link="world"/>
         <child link="floor"/>
-        <origin xyz="0 -.4826 0" rpy="0 0 0"/> 
+        <origin xyz="0 -.4826 0.05" rpy="0 0 1.57"/> 
     </joint>
 
     <joint name="floor_to_wall" type="fixed">
-        <parent link="floor"/>
+        <parent link="world"/>
         <child link="wall"/>
-        <origin xyz="0 0 1" rpy="0 0 0"/>
+        <origin xyz=".43 0 1" rpy="0 0 0"/>
     </joint>
-
-<!--
-    <joint name="floor_to_base_link" type="fixed">
-        <parent link="floor"/>
-        <child link="base_link"/>
-        <origin xyz="0 0.4826 0" rpy="0 0 0"/>   Adjust xyz values for desired robot position 
-    </joint>-->
 
     <xacro:sensor_d435i parent="world" name="camera">
         <origin xyz="-1 0 0" rpy="0 0 0"/>
@@ -90,16 +89,16 @@
 
 
     <joint name="floor_link_to_d435" type="fixed">
-        <origin xyz="0 -.6858 0.58" rpy="0 1.57 1.57"/> <!-- adjust the position and orientation  <origin xyz="0 -0.6858 0.5846" rpy="0 1.57 1.57"/> -->
+        <origin xyz="0 -.6858 0.68" rpy="0 1.57 1.57"/> <!-- adjust the position and orientation  <origin xyz="0 -0.6858 0.5846" rpy="0 1.57 1.57"/> -->
         <parent link="world"/> <!-- or whichever link you want to attach to -->
         <child link="camera_link"/>
     </joint>
 
-    <joint name="floor_to_orange_block" type="fixed">
-        <origin xyz="0 -.1 0.005"/> <!-- Position on the floor. Change x, y to your preference. z is half the height of the block to make it sit on the floor. -->
-        <parent link="floor"/>
-        <child link="orange_block"/>
-    </joint>
+    <joint name="world_to_orange_block" type="floating">
+        <origin xyz="0 0 1"/> 
+        <parent link="world"/>
+        <child link="orange_block"/> 
+    </joint> 
 
     <!-- Add more objects as required -->  
 

@@ -1,0 +1,24 @@
+<launch>
+
+    <!-- Include display.launch from urdf_tutorial package -->
+    <include file="$(find urdf_tutorial)/launch/display.launch">
+      <arg name="model" value="/home/snw13/ar3_ws/src/workcell_description/urdf/workcell.urdf"/>
+  </include>
+
+
+<!-- RViz with custom configuration -->
+<node name="rviz_ar3" pkg="rviz" type="rviz" args="-d $(find workcell_description)/rviz/ar3.rviz" output="screen"/>
+  
+
+  <!-- Nodelet manager -->
+  <node pkg="nodelet" type="nodelet" name="nodelet_manager" args="manager" />
+
+  <!-- Load point_cloud_xyzrgb nodelet -->
+  <node pkg="nodelet" type="nodelet" name="point_cloud_xyzrgb" args="load depth_image_proc/point_cloud_xyzrgb nodelet_manager">
+    <remap from="rgb/camera_info" to="/camera/color/camera_info"/>
+    <remap from="rgb/image_rect_color" to="/camera/color/image_raw"/>
+    <remap from="depth_registered/image_rect" to="/camera/depth/image_rect_raw"/>
+    <remap from="depth_registered/points" to="/camera/depth/points"/>
+  </node>
+
+</launch>
